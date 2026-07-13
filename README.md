@@ -1,10 +1,4 @@
-Aduh, minta maaf! Saya faham, maksud anda mahu teks biasa markdown yang sedia untuk disalin (*copy-paste*) bulat-bulat tanpa ia terperangkap di dalam satu lagi kotak kod pembungkus.
-
-Berikut adalah teks penuh `README.md` tersebut. Anda boleh terus sorot (*highlight*) dari tajuk utama hinggalah ke baris paling bawah, salin, dan tampal terus ke dalam fail `README.md` anda:
-
----
-
-# Java-Based Hospitality Resource & Booking Management System 🏨
+# Java-Booking Management System 🏨
 
 ## 📌 Overview
 
@@ -12,7 +6,7 @@ A pure Object-Oriented Programming (OOP) Java terminal application engineered to
 
 Built with a focus on strict runtime memory integrity, dynamic polymorphic data routing, and structural data persistence via text-based storage streams.
 
----
+
 
 ## 🚀 Core Features & OOP Architecture
 
@@ -21,7 +15,7 @@ Built with a focus on strict runtime memory integrity, dynamic polymorphic data 
 * **Stateful Checkout Recovery Ledger:** Seamlessly logs active customer stay durations, calculates dynamic pricing schemas on the fly, and systematically releases tracking nodes back into the vacant pool upon checkout execution.
 * **Flat-File Database Persistence:** Implements robust I/O streams (`Scanner` and `PrintWriter`) to serialize, backup, and load active customer data grids from persistent storage buffers (`bookings.txt`).
 
----
+
 
 ## 💻 Terminal Execution Preview
 
