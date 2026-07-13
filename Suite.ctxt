@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Suite
+comment1.params=roomNumber\ pricePerNight\ suiteName
+comment1.target=Suite(int,\ double,\ java.lang.String)
+comment2.params=
+comment2.target=java.lang.String\ getSuiteName()
+comment3.params=
+comment3.target=void\ displayRoomDetails()
+numComments=4

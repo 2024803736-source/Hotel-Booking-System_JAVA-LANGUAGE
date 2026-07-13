@@ -1,0 +1,23 @@
+#BlueJ class context
+comment0.target=HotelBookingApp
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment10.params=
+comment10.target=void\ saveBookings()
+comment2.params=
+comment2.target=void\ initializeSuites()
+comment3.params=input
+comment3.target=void\ bookRoom(java.util.Scanner)
+comment4.params=
+comment4.target=void\ viewAllBookings()
+comment5.params=input
+comment5.target=void\ updateBooking(java.util.Scanner)
+comment6.params=input
+comment6.target=void\ removeOrCheckout(java.util.Scanner)
+comment7.params=r
+comment7.target=void\ releaseRoom(Room)
+comment8.params=input
+comment8.target=void\ searchBooking(java.util.Scanner)
+comment9.params=
+comment9.target=void\ loadBookings()
+numComments=11

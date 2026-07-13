@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Room
+comment1.params=roomNumber\ pricePerNight
+comment1.target=Room(int,\ double)
+comment2.params=duration
+comment2.target=double\ calculatePrice(int)
+comment3.params=
+comment3.target=void\ displayRoomDetails()
+numComments=4
